@@ -1,5 +1,16 @@
 # Block Blaster
 
-In this 3D game, shoot blocks to score points before time runs out. Green blocks add 5 points and red blocks cost you 5. White blocks give you more time, while yellow blocks take time away.
+A two-level 3D game about choosing targets under time pressure.
 
-Score 250 points to beat level 1 and 500 to beat level 2.
+![Block Blaster illustration](docs/project-overview.svg)
+
+## How to score
+
+| Target | Effect |
+| --- | --- |
+| Green | Gain 5 points |
+| Red | Lose 5 points |
+| White | Gain time |
+| Yellow | Lose time |
+
+The first level takes 250 points to clear. The second doubles the target to 500. When time runs low, a white block can be worth more than another five points.
