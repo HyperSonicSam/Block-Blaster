@@ -1,2 +1,5 @@
-# Block-Blaster
- Shoot and score to win this simple 3D game of Block Blasting. Shoot the green blocks for 5 points, White blocks for added time, Yellow blocks for reduced time and Red blocks for -5 points. A total of 250 points and 500 points are needed to win Level 1 and 2 respectively.
+# Block Blaster
+
+In this 3D game, shoot blocks to score points before time runs out. Green blocks add 5 points and red blocks cost you 5. White blocks give you more time, while yellow blocks take time away.
+
+Score 250 points to beat level 1 and 500 to beat level 2.
